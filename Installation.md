@@ -1,5 +1,7 @@
 # Installation
 
+如果下边的指令您不能理解, 这里还有更详细的 [安装教程](https://jasper-zhang1.gitbooks.io/influxdb/content/Introduction/installation.html).
+
 ## First - 第一步
 
 你首先需要先安装 [InfluxDB](https://www.influxdata.com/products/influxdb-overview/), 用于记录数据.
