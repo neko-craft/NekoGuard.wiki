@@ -7,6 +7,7 @@
 - `nekoguard.lookup.block`: 允许使用 `/nekoguard lookup block`
 - `nekoguard.lookup.death`: 允许使用 `/nekoguard lookup death`
 - `nekoguard.lookup.container`: 允许使用 `/nekoguard lookup container`
+- `nekoguard.lookup.explosion`: 允许使用 `/nekoguard lookup explosion`
 - `nekoguard.lookup.session`: 允许使用 `/nekoguard lookup session`
 
 ## 管理员节点
