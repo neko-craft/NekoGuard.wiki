@@ -43,6 +43,10 @@
 
 查询容器操作记录
 
+### `/nekoguard lookup explosion`
+
+查询实体爆炸及来源目标记录
+
 ## `/nekoguard rollback`
 
 用于回档的命令
