@@ -22,3 +22,4 @@
 - `nekoguard.rollback.block`: 允许使用 `/nekoguard rollback block`
 - `nekoguard.rollback.container`: 允许使用 `/nekoguard rollback container`
 - `nekoguard.rollback.entity`: 允许使用 `/nekoguard rollback entity`
+- `nekoguard.unlimited`: 不限制玩家查询命令的执行时间间隔
