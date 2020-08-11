@@ -53,6 +53,8 @@ See also: https://portal.influxdata.com/downloads
 
 > Enter the unzipped directory, then run `influxd.exe`.
 
+_反正就是下载完了文件然后直接解压, 开服前运行目录里的 `influxd.exe` 就可以了_
+
 ### Other operating systems - 其他系统
 
 Run:
