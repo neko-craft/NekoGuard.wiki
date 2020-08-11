@@ -28,13 +28,6 @@ wget https://dl.influxdata.com/influxdb/releases/influxdb-1.8.1.x86_64.rpm
 sudo yum localinstall influxdb-1.8.1.x86_64.rpm
 ```
 
-### RedHat & CentOS
-
-```bash
-wget https://dl.influxdata.com/influxdb/releases/influxdb-1.8.1.x86_64.rpm
-sudo yum localinstall influxdb-1.8.1.x86_64.rpm
-```
-
 ### Windows
 
 下载: https://dl.influxdata.com/influxdb/releases/influxdb-1.8.1_windows_amd64.zip , 并解压
