@@ -9,6 +9,7 @@
 - `nekoguard.lookup.container`: 允许使用 `/nekoguard lookup container`
 - `nekoguard.lookup.explosion`: 允许使用 `/nekoguard lookup explosion`
 - `nekoguard.lookup.session`: 允许使用 `/nekoguard lookup session`
+- `nekoguard.lookup.explosion`: 允许使用 `/nekoguard lookup explosion`
 
 ## 管理员节点
 
@@ -23,3 +24,4 @@
 - `nekoguard.rollback.container`: 允许使用 `/nekoguard rollback container`
 - `nekoguard.rollback.entity`: 允许使用 `/nekoguard rollback entity`
 - `nekoguard.unlimited`: 不限制玩家查询命令的执行时间间隔
+- `nekoguard.delete`: 允许玩家删除数据
